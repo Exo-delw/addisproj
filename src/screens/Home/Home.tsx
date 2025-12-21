@@ -67,6 +67,7 @@ const partnerLogos = [
 export const Home = (): JSX.Element => {
   return (
     <div className="bg-white overflow-hidden w-full min-w-[1440px] relative">
+
       <section className="relative w-full">
         <CallToActionSection />
       </section>

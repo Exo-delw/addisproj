@@ -9,11 +9,11 @@ const navigationLinks = [
 
 export const CallToActionSection = (): JSX.Element => {
   return (
-    <header className="flex w-full items-center justify-between px-12 py-6 relative">
+    <header className="flex w-full bg-[#064028] items-center justify-between px-12 py-6 relative">
       <img
         className="relative w-[91px] h-[68px] object-cover"
         alt="Image"
-        src="/image-11-1.png"
+        src="/whitelogo.png"
       />
 
       <nav className="inline-flex items-center gap-[84px] relative flex-[0_0_auto]">
@@ -21,7 +21,7 @@ export const CallToActionSection = (): JSX.Element => {
           <a
             key={index}
             href={link.href}
-            className="relative w-fit mt-[-1.00px] [font-family:'Lora',Helvetica] font-normal text-black text-xl tracking-[0] leading-[29.3px] whitespace-nowrap hover:opacity-70 transition-opacity"
+            className="relative w-fit mt-[-1.00px] [font-family:'Lora',Helvetica] font-normal text-white text-xl tracking-[0] leading-[29.3px] whitespace-nowrap hover:opacity-70 transition-opacity"
           >
             {link.label}
           </a>

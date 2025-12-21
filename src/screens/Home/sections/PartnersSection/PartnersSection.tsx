@@ -27,7 +27,7 @@ const partnersData = [
 
 export const PartnersSection = (): JSX.Element => {
   return (
-    <section className="flex items-center gap-[21px] w-full justify-center px-4">
+    <section className="flex items-center gap-[21px] w-full justify-center px-4 bg-white">
       {partnersData.map((partner) => (
         <Card
           key={partner.id}

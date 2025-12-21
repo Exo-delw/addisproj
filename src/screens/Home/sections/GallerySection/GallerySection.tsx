@@ -8,9 +8,7 @@ const valuesData = [
     description:
       "We deliver high-quality services that exceed expectations and create lasting impact through our commitment to excellence.",
     icon: "/excellence-svgrepo-com-1.svg",
-    iconClass: "w-[102.65px] h-[102.65px] rotate-[15.99deg]",
-    rotation: "rotate-[-15.99deg]",
-    position: "top-[116px] left-[65px]",
+    iconClass: "w-[102px] h-[102px] rotate-[15deg]",
   },
   {
     id: "impact",
@@ -18,9 +16,7 @@ const valuesData = [
     description:
       "Making a positive impact is at the core of our values. We are dedicated to creating meaningful change, empowering individuals and organizations to thrive and contribute to a better future.",
     icon: "/application-effect-svgrepo-com-1.svg",
-    iconClass: "w-[87.52px] h-[87.52px] rotate-[-20.52deg]",
-    rotation: "rotate-[20.52deg]",
-    position: "top-[116px] left-[567px]",
+    iconClass: "w-[88px] h-[88px] rotate-[-20deg]",
   },
   {
     id: "innovation",
@@ -29,10 +25,9 @@ const valuesData = [
       "We embrace innovation as a driving force, constantly seeking new solutions and approaches to meet evolving client needs and revolutionize industries.",
     icon: "/idea-svgrepo-com--1--1.svg",
     iconClass: "w-20 h-20",
-    rotation: "",
-    position: "top-72 left-[308px]",
   },
 ];
+
 
 export const GallerySection = (): JSX.Element => {
   return (
@@ -43,28 +38,39 @@ export const GallerySection = (): JSX.Element => {
         src="/grid-layers---v1.png"
       />
 
-      <div className="relative max-w-[1167px] mx-auto px-4">
-        <div className="relative h-[683px]">
+      <div className="relative max-w-[1200px] mx-auto px-4">
+        {/* ROW */}
+        <div className="flex justify-between items-stretch gap-8">
           {valuesData.map((value) => (
             <Card
-              key={value.id}
-              className={`absolute w-[487px] h-[299px] bg-[#f8ffaa] rounded-2xl border border-solid border-[#ae8631] ${value.rotation} ${value.position}`}
-            >
-              <CardContent className="flex flex-col items-start gap-[58px] p-4 h-full">
+  key={value.id}
+  className="
+    flex-1
+    bg-[#f8ffaa]
+    rounded-2xl
+    border border-[#ae8631]
+    cursor-pointer
+    transition-all
+    duration-300
+    ease-out
+    hover:-translate-y-2
+    hover:shadow-[0_20px_40px_rgba(0,0,0,0.15)]
+  "
+>
+
+              <CardContent className="flex flex-col gap-10 p-6 h-full">
                 <img
-                  className={`relative ${value.iconClass}`}
+                  className={value.iconClass}
                   alt={`${value.title} icon`}
                   src={value.icon}
                 />
 
-                <div className="flex flex-col items-start gap-2 w-full">
-                  <h3 className="w-full [font-family:'Lora',Helvetica] font-semibold text-black text-3xl tracking-[0] leading-[51px]">
+                <div className="flex flex-col gap-3">
+                  <h3 className="[font-family:'Lora',Helvetica] font-semibold text-black text-2xl">
                     {value.title}
                   </h3>
 
-                  <p
-                    className={`w-full [font-family:'Inter',Helvetica] font-normal ${value.id === "innovation" ? "text-gray-700" : "text-black"} text-[13px] tracking-[${value.id === "impact" ? "-0.26px" : "0"}] leading-[16.4px]`}
-                  >
+                  <p className="text-sm text-gray-700 leading-relaxed">
                     {value.description}
                   </p>
                 </div>

@@ -3,14 +3,10 @@ import { Button } from "../../../../components/ui/button";
 
 export const HeroSection = (): JSX.Element => {
   return (
-    <section className="relative w-full bg-[#f9fcd4] rounded-2xl overflow-hidden">
-      <div className="absolute inset-0 w-full h-full bg-[linear-gradient(180deg,rgba(250,255,186,1)_0%,rgba(255,255,255,1)_100%)] pointer-events-none" />
+    <section className="relative w-full bg-white rounded-2xl overflow-hidden">
+      <div className="absolute inset-0 w-full h-full bg-white pointer-events-none" />
 
-      <img
-        className="absolute inset-0 w-full h-full object-cover pointer-events-none"
-        alt="Grid"
-        src="/grid-1.svg"
-      />
+      
 
       <div className="relative z-10 flex flex-col items-center gap-8 px-4 py-16">
         <div className="flex flex-col w-full max-w-[1080px] items-center gap-4">

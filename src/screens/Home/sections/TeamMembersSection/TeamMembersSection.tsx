@@ -22,6 +22,11 @@ const teamMembers = [
 export const TeamMembersSection = (): JSX.Element => {
   return (
     <section className="w-full bg-white py-12 px-4">
+      <h2 className="pt-16 mb-16 pl-24 text-4xl font-bold text-[#064028]">
+  What our clients say
+</h2>
+
+
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           <Card className="bg-gold rounded-2xl border-0 overflow-hidden">
