@@ -52,9 +52,9 @@ const servicesData = [
   },
 ];
 
-export const TestimonialsSection = (): JSX.Element => {
+export const TestimonialsSection = ({ onShowEventPlanning }: { onShowEventPlanning?: () => void }): JSX.Element => {
   return (
-    <section className="w-full py-12" bg-white>
+    <section id="services" className="w-full py-12" bg-white>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto px-4">
         {servicesData.map((service) => (
           <Card
@@ -78,7 +78,10 @@ export const TestimonialsSection = (): JSX.Element => {
                 </p>
               </div>
 
-              <button className="inline-flex items-center justify-end gap-[9px] mt-auto">
+              <button 
+                className="inline-flex items-center justify-end gap-[9px] mt-auto"
+                onClick={service.id === 1 ? onShowEventPlanning : undefined}
+              >
                 <span className="[font-family:'Poppins',Helvetica] font-medium text-[#ae8631] text-[15px] tracking-[-0.25px] leading-5 whitespace-nowrap">
                   Read more
                 </span>

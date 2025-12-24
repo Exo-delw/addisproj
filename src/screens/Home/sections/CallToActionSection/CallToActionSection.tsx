@@ -1,9 +1,10 @@
 import React from "react";
+import { Link } from "react-router-dom";
 import { Button } from "../../../../components/ui/button";
 
 const navigationLinks = [
   { label: "Home", href: "#home" },
-  { label: "Blogs", href: "#blogs" },
+  { label: "Blogs", href: "/blog" },
   { label: "Services", href: "#services" },
 ];
 
@@ -18,13 +19,13 @@ export const CallToActionSection = (): JSX.Element => {
 
       <nav className="inline-flex items-center gap-[84px] relative flex-[0_0_auto]">
         {navigationLinks.map((link, index) => (
-          <a
+          <Link
             key={index}
-            href={link.href}
+            to={link.href}
             className="relative w-fit mt-[-1.00px] [font-family:'Lora',Helvetica] font-normal text-white text-xl tracking-[0] leading-[29.3px] whitespace-nowrap hover:opacity-70 transition-opacity"
           >
             {link.label}
-          </a>
+          </Link>
         ))}
       </nav>
 

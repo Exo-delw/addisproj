@@ -1,4 +1,5 @@
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import { Button } from "../../components/ui/button";
 import { Card, CardContent } from "../../components/ui/card";
 import { CallToActionSection } from "./sections/CallToActionSection";
@@ -65,6 +66,8 @@ const partnerLogos = [
 ];
 
 export const Home = (): JSX.Element => {
+  const navigate = useNavigate();
+
   return (
     <div className="bg-white overflow-hidden w-full min-w-[1440px] relative">
 
@@ -133,7 +136,7 @@ export const Home = (): JSX.Element => {
       </section>
 
       <section className="relative w-full">
-        <TestimonialsSection />
+        <TestimonialsSection onShowEventPlanning={() => navigate('/eventplanning')} />
       </section>
 
       <section className="relative w-full">

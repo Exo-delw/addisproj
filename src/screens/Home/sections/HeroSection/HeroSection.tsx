@@ -3,7 +3,7 @@ import { Button } from "../../../../components/ui/button";
 
 export const HeroSection = (): JSX.Element => {
   return (
-    <section className="relative w-full bg-white rounded-2xl overflow-hidden">
+    <section id="home" className="relative w-full bg-white rounded-2xl overflow-hidden">
       <div className="absolute inset-0 w-full h-full bg-white pointer-events-none" />
 
       
@@ -14,9 +14,10 @@ export const HeroSection = (): JSX.Element => {
             Empowering Growth.
           </h1>
 
-          <h2 className="w-full bg-[linear-gradient(159deg,rgba(40,112,90,1)_0%,rgba(174,134,49,1)_100%)] [-webkit-background-clip:text] bg-clip-text [-webkit-text-fill-color:transparent] [text-fill-color:transparent] [font-family:'Poppins',Helvetica] font-semibold text-transparent text-[57px] text-center tracking-[-0.25px] leading-[64px]">
-            Import-Export, consulting, events and more.
-          </h2>
+          <h2 className="w-full text-[#064028] [font-family:'Poppins',Helvetica] font-semibold text-[57px] text-center tracking-[-0.25px] leading-[64px]">
+  Import-Export, consulting, events and more.
+</h2>
+
 
           <p className="w-full max-w-[720px] [font-family:'Lora',Helvetica] font-medium text-[#000000cc] text-2xl text-center tracking-[0.15px] leading-6">
             Guiding you toward global growth with personalized consulting and
@@ -41,13 +42,7 @@ export const HeroSection = (): JSX.Element => {
           </Button>
         </div>
 
-        <div className="w-full max-w-[565px] mt-16 [font-family:'Inter',Helvetica] font-medium text-[#000000b2] text-lg text-justify tracking-[0] leading-[25.8px]">
-          We envision a future where education is accessible, technology is
-          transformative, manufacturing is sustainable, community services are
-          inclusive, and agriculture is prosperous. Join us on this exciting
-          journey as we empower businesses, innovate for success, and lead the
-          way towards a brighter future.
-        </div>
+        
       </div>
     </section>
   );

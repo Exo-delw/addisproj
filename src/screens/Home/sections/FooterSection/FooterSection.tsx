@@ -3,13 +3,28 @@ import { Button } from "../../../../components/ui/button";
 import { Input } from "../../../../components/ui/input";
 import { Label } from "../../../../components/ui/label";
 import { Textarea } from "../../../../components/ui/textarea";
+import { Link } from "react-router-dom";
+
 
 const services = [
-  "Event Planning and Organizing",
-  "Digital Marketing Services",
-  "Business clinic Hub",
-  "Short term trainings",
+  {
+    label: "Event Planning and Organizing",
+    path: "/eventplanning",
+  },
+  {
+    label: "Digital Marketing Services",
+    path: "/services/digital-marketing",
+  },
+  {
+    label: "Business Clinic Hub",
+    path: "/services/business-clinic",
+  },
+  {
+    label: "Short Term Trainings",
+    path: "/services/trainings",
+  },
 ];
+
 
 const contactInfo = [
   "+251-979-103-145 / +251-937-625-078",
@@ -19,16 +34,17 @@ const contactInfo = [
 
 export const FooterSection = (): JSX.Element => {
   return (
-    <footer className="flex w-full items-center gap-32 px-8 lg:px-[117px] lg:pl-[161px] py-16 bg-white">
+    <footer className="flex w-full items-center gap-32 px-8 lg:px-[117px] lg:pl-[161px] py-16 bg-[#064028]
+">
       <div className="flex flex-col w-full max-w-[392px] items-start justify-between px-6 py-8 rounded-2xl border border-solid border-[#ae8631]">
         <div className="flex-col gap-6 flex items-start w-full">
           <div className="inline-flex flex-col items-start gap-5">
-            <div className="w-60 mt-[-1.00px] [font-family:'Inter',Helvetica] font-medium text-[#28705a] text-[10px] tracking-[0.40px] leading-[14px]">
+            <div className="w-60 mt-[-1.00px] [font-family:'Inter',Helvetica] font-medium text-white text-[10px] tracking-[0.40px] leading-[14px]">
               FEEDBACK
             </div>
 
             <h2 className="w-80 [font-family:'Poppins',Helvetica] font-normal text-[28px] tracking-[-0.56px] leading-7">
-              <span className="text-[#00000078] tracking-[-0.16px] leading-[36.4px]">
+              <span className="text-[#B8860B] tracking-[-0.16px] leading-[36.4px]">
                 Have any questions?
               </span>
               <span className="text-black tracking-[-0.16px] leading-[0.1px]">
@@ -109,20 +125,21 @@ export const FooterSection = (): JSX.Element => {
         <div className="flex-col gap-16 flex items-start w-full">
           <div className="gap-6 flex items-start w-full">
             <div className="flex-1 flex flex-col items-start gap-6">
-              <div className="mt-[-1.00px] [font-family:'Inter',Helvetica] font-medium text-[#28705a] text-[10px] tracking-[0.40px] leading-[14px]">
+              <div className="mt-[-1.00px] [font-family:'Inter',Helvetica] font-medium text-[#B8860B] text-[10px] tracking-[0.40px] leading-[14px]">
                 SERVICES
               </div>
 
-              <div className="flex flex-col items-start gap-[5px] w-full">
-                {services.map((service, index) => (
-                  <div
-                    key={index}
-                    className="[font-family:'Lora',Helvetica] font-normal text-black text-xs tracking-[0] leading-[30.0px] w-full"
-                  >
-                    {service}
-                  </div>
-                ))}
-              </div>
+             <div className="flex flex-col items-start gap-[5px] w-full">
+  {services.map((service) => (
+    <Link
+      key={service.path}
+      to={service.path}
+      className="[font-family:'Lora',Helvetica] font-normal text-white text-xs tracking-[0] leading-[30.0px] w-full hover:underline"
+    >
+      {service.label}
+    </Link>
+  ))}
+</div>
             </div>
 
             <img
@@ -133,7 +150,7 @@ export const FooterSection = (): JSX.Element => {
           </div>
 
           <div className="w-full flex flex-col items-start gap-6">
-            <div className="mt-[-1.00px] [font-family:'Inter',Helvetica] font-medium text-[#28705a] text-[10px] tracking-[0.40px] leading-[14px]">
+            <div className="mt-[-1.00px] [font-family:'Inter',Helvetica] font-medium text-[#B8860B] text-[10px] tracking-[0.40px] leading-[14px]">
               CONTACT US
             </div>
 
@@ -141,7 +158,7 @@ export const FooterSection = (): JSX.Element => {
               {contactInfo.map((info, index) => (
                 <div
                   key={index}
-                  className="[font-family:'Inter',Helvetica] font-normal text-black text-sm tracking-[0] leading-[19.6px] w-full"
+                  className="[font-family:'Inter',Helvetica] font-normal text-white text-sm tracking-[0] leading-[19.6px] w-full"
                 >
                   {info}
                 </div>
